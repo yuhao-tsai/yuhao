@@ -2,7 +2,7 @@
 
 ## 1. 本週成品網址
 
-- [點我看網頁成品](https://github.com/yuhao-tsai/yuhao/w07/index.html)
+- [點我看網頁成品](https://github.com/yuhao-tsai/yuhao/blob/main/week07/README.md)
 - <img width="1905" height="587" alt="image" src="https://github.com/user-attachments/assets/26c96830-17ac-4f9f-a7b2-e663f830c733" />
 
 
