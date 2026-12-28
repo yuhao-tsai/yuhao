@@ -3,11 +3,13 @@
 ## 1. 本週成品網址
 
 - [點我看網頁成品](https://github.com/yuhao-tsai/yuhao/w07/index.html)
+- <img width="1905" height="587" alt="image" src="https://github.com/user-attachments/assets/26c96830-17ac-4f9f-a7b2-e663f830c733" />
+
 
 ## 2. 本週個人化修改（我改了哪裡？）
 
-- 我把店名改成：
-- 我修改了哪個區塊的內容或顏色：
+- 我把店名改成：無敵屋景咖啡店
+- 我修改了哪個區塊的內容或顏色： Hero 標語、About 店家介紹、 飲品名稱與價格、 店內展示圖片
 
 ## 3. 本週思考題（Reflection）
 
